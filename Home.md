@@ -1,13 +1,14 @@
-# Welcome to the FactorioScenarioMultiplayerSpawn wiki!
+# Welcome to the FactorioScenarioMultiplayerSpawn Wiki!
 
-# TODO:
-**Fill this out I guess? Possibly use this instead of the README.md file...**
+**__TODO: Fill this out I guess? Possibly use this instead of the README.md file...__**
 
-# FactorioScenarioMultiplayerSpawn
+## Scenario Overview
 A custom scenario for allowing separate spawn locations in multiplayer. Designed for Co-op and PvE. 
 
-## WARNING! STILL IN DEVELOPMENT!
-I'm mostly cleaning up my 0.17 work at this point, it seems pretty stable. There could still be some game breaking bugs in there based on your config settings, but I'm feeling pretty good about it overall now. My own home server ran for 20+ game hours with a few consistent players so it seems playable now.
+Provides a way for players to have their own starting areas. Players can drop in and join at any time during the game. Starting areas can be shared, all teams are friendly, all teams share vision and chat by default as well.
+
+Comes with a large number of configuration options that can be changed in the config.lua file.
+
 
 ## 0.17 Changes
 
