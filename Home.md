@@ -45,7 +45,7 @@ Example: `./factorio --start-server save_file.zip --server-settings your-server-
 #### OPTION 3 (Headless - No zip save BS)
 Place the scenario code in the game's scenario folder, typically something like "..\Factorio\scenarios\FactorioScenarioMultiplayerSpawn\\.."
 
-Start a new game (generates a random map based the config in your map-gen-settings.json file) from the command line:
+Start a new game (generates a random map based on the config in your map-gen-settings.json file) from the command line:
 `./factorio --start-server-load-scenario FactorioScenarioMultiplayerSpawn --map-gen-settings your-map-gen-settings.json --map-settings your-map-settings.json --server-settings my-server-settings.json`
 
 If you want to RESUME from this method, use something like this:
@@ -65,6 +65,11 @@ start_scenario_cmd="--start-server-load-scenario FactorioScenarioMultiplayerSpaw
 /factorio/bin/x64/factorio $start_scenario_cmd $settings_files $log_file $admin_list $map_gen_settings $map_settings
 ```
 
+## Map Generation Settings
+The best experience is typically low frequency, large and rich resources. Anything close to the default rail world preset often works.
+
+Keep in mind there is a bug with `--map-settings` which means you can't change evolution or pollution options when launching from the command line.
+
 ## Configuration
 
 Look in config.lua for some controls over the different modules.  
@@ -82,7 +87,7 @@ For now, just take a look at the source and it should be easy to understand I ho
 ## 0.17 Changes
 
 #### RSO removal
-I removed RSO because it was a pain to implement and support as a soft mod. And the mod author seemed to change his mind later about allowing my use case. Either way, I dropped it since vanilla resource gen is much better now. You have to make usre to follow the next instructions about map gen settings if you want a good experience.
+I removed RSO because it was a pain to implement and support as a soft mod. And the mod author seemed to change his mind later about allowing my use case. Either way, I dropped it since vanilla resource gen is much better now. You have to make sure to follow the instructions about map gen settings if you want a good experience.
 
 #### Removal of cmd line map gen settings
 0.17 allows you to provide map generation settings using `--map-gen-settings` when you launch the scenario from the command line. You should be using that to generate your maps. I will include an example/recommended settings with the scenario but it's up to you to make sure your game launches with whatever settings you want. Also use `--map-settings`, it seems that works for me now.
