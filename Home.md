@@ -1,6 +1,6 @@
 # Welcome to the FactorioScenarioMultiplayerSpawn Wiki!
 
-**__TODO: Fill this out I guess? Possibly use this instead of the README.md file...__**
+See the pages on the right for more detailed information and server setup instructions.
 
 ## Scenario Overview
 A custom scenario for allowing separate spawn locations in multiplayer. Designed for Co-op and PvE. 
@@ -9,24 +9,19 @@ Provides a way for players to have their own starting areas. Players can drop in
 
 Comes with a large number of configuration options that can be changed in the config.lua file.
 
-## TODO
-
-I need to update this with more details about the implementation and explain some of the configuration options.
-
-For now, just take a look at the source and it should be easy to understand I hope.
-
-## 0.17 Changes
+## 0.17 Major Changes
 
 #### RSO removal
-I removed RSO because it was a pain to implement and support as a soft mod. And the mod author seemed to change his mind later about allowing my use case. Either way, I dropped it since vanilla resource gen is much better now. You have to make sure to follow the instructions about map gen settings if you want a good experience.
+I removed RSO as a soft mod because it was a pain to implement and support as a soft mod. And the mod author seemed to change his mind later about allowing my use case. Either way, I dropped it since vanilla resource gen is much better now. You have to make sure to follow the instructions about map gen settings if you want a good experience.
 
 #### Removal of cmd line map gen settings
-0.17 allows you to provide map generation settings using `--map-gen-settings` when you launch the scenario from the command line. You should be using that to generate your maps. I will include an example/recommended settings with the scenario but it's up to you to make sure your game launches with whatever settings you want. Also use `--map-settings`, it seems that works for me now.
+0.17 allows you to provide map generation settings using `--map-gen-settings` when you launch the scenario from the command line. You should be using that to generate your maps. I will include an example/recommended settings with the scenario but it's up to you to make sure your game launches with whatever settings you want.
 
 `--map-gen-settings` is for terrain / resource / map gen
 `--map-settings` is for enemy evo / pollution settings
 
-NEVER MIND. I'm still struggling to get `--map-settings` to work... https://forums.factorio.com/viewtopic.php?f=7&t=67813&p=413154#p413154 Bug Report Filed I guess?
+--map-settings is still bugged:
+https://forums.factorio.com/viewtopic.php?f=7&t=67813&p=413154#p413154
 
 ## Credit
 
