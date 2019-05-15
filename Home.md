@@ -1,4 +1,5 @@
-# Welcome to the FactorioScenarioMultiplayerSpawn Wiki!
+# Welcome to the Factorio Scenario Multiplayer Spawn Wiki!
+_(aka "OARC's" scenario/mod)_
 
 See the pages on the right for more detailed information and server setup instructions.
 
