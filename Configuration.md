@@ -1,7 +1,8 @@
 ## Map Generation Settings
 The best experience is typically low frequency, large and rich resources. Anything close to the default rail world preset often works.
 
-Keep in mind there is a bug with `--map-settings` which means you can't change evolution or pollution options when launching from the command line. https://forums.factorio.com/viewtopic.php?f=182&t=67813
+~~Keep in mind there is a bug with `--map-settings` which means you can't change evolution or pollution options when launching from the command line. https://forums.factorio.com/viewtopic.php?f=182&t=67813~~
+This has been fixed in 0.17.48!
 
 ## Configuration
 
