@@ -1,9 +1,6 @@
 ## Map Generation Settings
 The best experience is typically low frequency, large and rich resources. Anything close to the default rail world preset often works.
 
-~~Keep in mind there is a bug with `--map-settings` which means you can't change evolution or pollution options when launching from the command line. https://forums.factorio.com/viewtopic.php?f=182&t=67813~~
-This has been fixed in 0.17.48!
-
 ## Configuration
 
 Look in config.lua for some controls over the different modules.  
@@ -49,7 +46,7 @@ This tracks all the map chunks, and every hour, unused chunks will be deleted. U
 Highly recommended feature for any public server. All players that leave within 15 minutes of starting have their starting area deleted (assuming no other players are using it.). Helps stop randoms filling up map area.
 
 ### LOCK_GOODIES_UNTIL_ROCKET_LAUNCH
-This locks power armor MK2, atomic bombs, artillery and speed/prod module 3s behind the first rocket launch. (Feature still WIP.)
+This locks power armor MK2, atomic bombs, artillery and speed/prod module 3s behind the first rocket launch.
 
 ## Other Settings
 You can tweak a ton of other things like the starting resources, distances, starting items, rocket silo positions, player list GUI, shared spawns, buddy spawns, soft mod settings, etc.
