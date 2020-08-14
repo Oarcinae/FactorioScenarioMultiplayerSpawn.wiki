@@ -21,9 +21,6 @@ I removed RSO as a soft mod because it was a pain to implement and support as a 
 `--map-gen-settings` is for terrain / resource / map gen
 `--map-settings` is for enemy evo / pollution settings
 
---map-settings is still bugged:
-https://forums.factorio.com/viewtopic.php?f=7&t=67813&p=413154#p413154
-
 ## Credit
 
 Several other portions of the code (tags, frontier style rocket silo) have also been adapted from other scenario code.
