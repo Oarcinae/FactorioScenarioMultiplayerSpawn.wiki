@@ -3,23 +3,10 @@ _(aka "OARC's" scenario/mod)_
 
 See the pages on the right for more detailed information and server setup instructions.
 
-## Scenario Overview
-A custom scenario for allowing separate spawn locations in multiplayer. Designed for Co-op and PvE. 
+## Mod Overview
 
-Provides a way for players to have their own starting areas. Players can drop in and join at any time during the game. Starting areas can be shared, all teams are friendly, all teams share vision and chat by default as well.
+(WORK IN PROGRESS! NEED TO UPDATE THIS FOR THE NEW MOD!!)
 
-Comes with a large number of configuration options that can be changed in the config.lua file.
-
-## 0.17 Major Changes
-
-#### RSO removal
-I removed RSO as a soft mod because it was a pain to implement and support as a soft mod. And the mod author seemed to change his mind later about allowing my use case. Either way, I dropped it since vanilla resource gen is much better now. You have to make sure to follow the instructions about map gen settings if you want a good experience.
-
-#### Removal of cmd line map gen settings
-0.17 allows you to provide map generation settings using `--map-gen-settings` when you launch the scenario from the command line. You should be using that to generate your maps. I will include an example/recommended settings with the scenario but it's up to you to make sure your game launches with whatever settings you want.
-
-`--map-gen-settings` is for terrain / resource / map gen
-`--map-settings` is for enemy evo / pollution settings
 
 ## Credit
 
