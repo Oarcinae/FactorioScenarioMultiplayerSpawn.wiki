@@ -1,5 +1,7 @@
 ## Instructions for starting a server
 
+_**THIS PAGE IS OUT OF DATE! NEEDS TO BE UPDATED FOR NEW MOD VERSION**_
+
 ### STEP 1
 
 Download the zip. 
